@@ -1,0 +1,5 @@
+{
+  "name": "deep-research",
+  "version": "1.0.0",
+  "description": "Two-agent research system that orchestrates parallel subagents to research any topic and synthesize a polished report."
+}

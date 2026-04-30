@@ -1,0 +1,24 @@
+{
+  "name": "the-third-mind",
+  "owner": {
+    "name": "Kayron Chip",
+    "email": "kc@modularthinking.io"
+  },
+  "plugins": [
+    {
+      "name": "deep-research",
+      "description": "Two-agent research system: a lead agent orchestrates parallel subagents to research any topic and synthesize a polished report.",
+      "source": "./deep-research"
+    },
+    {
+      "name": "think-better",
+      "description": "Structured thinking partner for decisions and problems. Runs triage, mode selection, guided questioning, and synthesis.",
+      "source": "./think-better"
+    },
+    {
+      "name": "closure-bias-check",
+      "description": "Analytical interrogator that breaks closure bias — challenges any document or decision by surfacing assumptions, gaps, and competing interpretations before you act.",
+      "source": "./closure-bias-check"
+    }
+  ]
+}
